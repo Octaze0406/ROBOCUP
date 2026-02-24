@@ -21,11 +21,11 @@ vncserver :1 -localhost no
 vncserver -list
 ```
 You should see something like:
-```
+
 TigerVNC server sessions:
 X DISPLAY #    RFB PORT #    PROCESS ID
 :1             5901          XXXX
-
+```
 ### Install a VNC Viewer on Your Laptop
 
 On your laptop: 
